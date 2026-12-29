@@ -1,3 +1,9 @@
+# House of Elevate now lives on its own site. Temporary (302) redirect so the
+# address can change later (for example to a custom subdomain). Forced (!) so
+# it wins over any leftover file. Affects only /houseofelevate and below.
+/houseofelevate      https://houseofelevate.netlify.app  302!
+/houseofelevate/*    https://houseofelevate.netlify.app  302!
+
 # Netlify rewrite rules — not a redirect to a new URL, a rewrite that
 # serves different content while keeping the URL the visitor sees.
 #
